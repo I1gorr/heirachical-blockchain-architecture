@@ -1,0 +1,32 @@
+# Python
+backend/venv/
+backend/__pycache__/
+backend/*.pyc
+backend/.env
+
+# Node
+node_modules/
+frontend/node_modules/
+hardhat/node_modules/
+
+# Build outputs
+frontend/dist/
+frontend/build/
+hardhat/artifacts/
+hardhat/cache/
+
+# Environment files
+.env
+.env.local
+*.env
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
